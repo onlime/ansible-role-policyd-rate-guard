@@ -136,10 +136,10 @@ You need no knowledge of Molecule or Docker: the commands below are all there is
 $ git clone https://github.com/onlime/ansible-role-policyd-rate-guard.git
 $ cd ansible-role-policyd-rate-guard
 $ python3 -m venv .venv
-$ .venv/bin/pip install ansible-core ansible-lint molecule 'molecule-plugins[docker]'
+$ .venv/bin/pip install ansible ansible-lint molecule 'molecule-plugins[docker]'
 ```
 
-The tools are installed in `.venv` in the repository (ignored by git). Activate it in every new shell before running the commands below:
+The tools are installed in `.venv` in the repository (ignored by git), along with all collections the tests need (they come with `ansible`, `ansible-core` alone would have to download them from Ansible Galaxy). Activate it in every new shell before running the commands below:
 
 ```bash
 $ source .venv/bin/activate
@@ -151,7 +151,7 @@ $ source .venv/bin/activate
 $ ansible-lint --profile production
 ```
 
-The first run installs the collection `ansible.mysql` (from `requirements.yml`). It ends with `Passed: 0 failure(s), 0 warning(s)`.
+It ends with `Passed: 0 failure(s), 0 warning(s)`.
 
 ### Tests
 

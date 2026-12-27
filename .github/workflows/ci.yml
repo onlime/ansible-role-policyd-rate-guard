@@ -23,7 +23,8 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.13'
-      - run: pip install ansible-core ansible-lint
+      # not only ansible-core: ansible brings all collections, so this doesn't depend on Ansible Galaxy
+      - run: pip install ansible ansible-lint
       - name: ansible-lint
         run: ansible-lint --profile production
 
@@ -50,7 +51,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.13'
-      - run: pip install ansible-core molecule 'molecule-plugins[docker]'
+      - run: pip install ansible molecule 'molecule-plugins[docker]'
       - name: Molecule
         env:
           POLICYD_REPO_PATH: ${{ github.workspace }}/policyd-rate-guard
