@@ -1,8 +1,8 @@
 # CHANGELOG
 
-## [v1.1.0](https://github.com/onlime/ansible-role-policyd-rate-guard/tree/v1.1.0) (2026-12-27)
+## [v1.1.1](https://github.com/onlime/ansible-role-policyd-rate-guard/tree/v1.1.1) (2026-12-27)
 
-For [PolicydRateGuard v1.1.0](https://github.com/onlime/policyd-rate-guard/releases/tag/v1.1.0), which reports abuse and includes database migrations. The role applies them while the running daemon keeps counting. Don't run it during a database backup.
+For [PolicydRateGuard v1.1.1](https://github.com/onlime/policyd-rate-guard/releases/tag/v1.1.1), which reports abuse and includes database migrations. The role applies them while the running daemon keeps counting. Don't run it during a database backup. If you have tens of millions of messages, read [Large databases](https://github.com/onlime/policyd-rate-guard#large-databases) first. There is no v1.1.0 of this role.
 
 **Added:**
 

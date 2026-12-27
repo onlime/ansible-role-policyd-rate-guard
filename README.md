@@ -35,7 +35,7 @@ or in your `requirements.yml`:
 ```yaml
 roles:
   - name: onlime.policyd_rate_guard
-    version: v1.1.0
+    version: v1.1.1
 ```
 
 ## Usage
@@ -56,7 +56,7 @@ To change the database passwords, update them in the vault and run once with `-e
 
 | Variable | Default | Description |
 | --- | --- | --- |
-| `policyd_version` | `v1.1.0` | Release tag (or commit) of PolicydRateGuard. Don't use a branch: every run would deploy whatever it points to. |
+| `policyd_version` | `v1.1.1` | Release tag (or commit) of PolicydRateGuard. Don't use a branch: every run would deploy whatever it points to. |
 | `policyd_repo` | GitHub | Git repository |
 | `policyd_mysql_pass` | `vault_policyd_mysql_pass` | Password of the daemon's database user `policyd_mysql_user` (`policyd`) |
 | `policyd_yoyo_mysql_pass` | `vault_policyd_yoyo_mysql_pass` | Password of the migration user `policyd_yoyo_mysql_user` (`policyd-rate-guard`) |

@@ -2,7 +2,7 @@
 # PolicydRateGuard, https://github.com/onlime/policyd-rate-guard
 policyd_repo: https://github.com/onlime/policyd-rate-guard.git
 # A release tag (or a commit). Never a branch: every run would deploy whatever it points to.
-policyd_version: v1.1.0
+policyd_version: v1.1.1
 
 policyd_service_name: policyd-rate-guard
 # Dedicated system user the daemon and the cleanup job run as (no longer `postfix`)
