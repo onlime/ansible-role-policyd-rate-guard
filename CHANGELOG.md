@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## [v1.1.0](https://github.com/onlime/ansible-role-policyd-rate-guard/tree/v1.1.0) (2026-12-27)
+
+For [PolicydRateGuard v1.1.0](https://github.com/onlime/policyd-rate-guard/releases/tag/v1.1.0), which reports abuse and includes database migrations. The role applies them while the running daemon keeps counting. Don't run it during a database backup.
+
+**Added:**
+
+- `policyd_networks_alert_threshold` (default `0`, off) for `NETWORKS_ALERT_THRESHOLD`: an alert when a sender sends from many different networks. Before you set it with the webhook enabled, make sure that the receiving side looks at the new key `event`.
+
 ## [v1.0.0](https://github.com/onlime/ansible-role-policyd-rate-guard/tree/v1.0.0) (2026-11-08)
 
 For [PolicydRateGuard v1.0.0](https://github.com/onlime/policyd-rate-guard/releases/tag/v1.0.0), Debian 13 only. See "Upgrading from 0.x" in the README.

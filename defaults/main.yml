@@ -2,7 +2,7 @@
 # PolicydRateGuard, https://github.com/onlime/policyd-rate-guard
 policyd_repo: https://github.com/onlime/policyd-rate-guard.git
 # A release tag (or a commit). Never a branch: every run would deploy whatever it points to.
-policyd_version: v1.0.0
+policyd_version: v1.1.0
 
 policyd_service_name: policyd-rate-guard
 # Dedicated system user the daemon and the cleanup job run as (no longer `postfix`)
@@ -36,6 +36,9 @@ policyd_quota: 1000
 policyd_action_text_blocked: ''
 # Answer on internal errors: DUNNO (accept) or DEFER_IF_PERMIT
 policyd_fail_action: DUNNO
+# Alert (log and webhook) when a sender has sent from this many networks (IPv4 /16, IPv6 /32) in 24 hours, 0 = off.
+# With the webhook enabled, the receiving side must look at `event` first, or it takes the alert for a reached quota.
+policyd_networks_alert_threshold: 0
 # Days to keep rows in the messages table, 0 = forever
 policyd_message_retention: 365
 policyd_sentry_dsn: ''

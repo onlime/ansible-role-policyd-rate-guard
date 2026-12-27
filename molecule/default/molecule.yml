@@ -30,6 +30,7 @@ provisioner:
         # special characters, to test the quoting in the env file and the URL-encoding in yoyo.ini
         policyd_mysql_pass: 'p@ss:w/rd%1"x#y\z'
         policyd_yoyo_mysql_pass: 'yoyo?#&%pass'
+        policyd_networks_alert_threshold: 10
         # as in production: the JWT webhook (validated by `check`; nothing calls it below the quota)
         policyd_webhook_enabled: true
         policyd_webhook_url: 'https://airpane.example/api/policyd/{sender}'

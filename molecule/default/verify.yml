@@ -129,6 +129,11 @@
       changed_when: false
       failed_when: verify_count.stdout | int < 2
 
+    - name: The alert on many networks is configured
+      ansible.builtin.command:
+        cmd: grep -Fx NETWORKS_ALERT_THRESHOLD=10 /etc/policyd-rate-guard/policyd-rate-guard.env
+      changed_when: false
+
     - name: The log line format is unchanged (queue ID is the 4th field)
       ansible.builtin.shell:
         executable: /bin/bash
